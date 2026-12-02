@@ -17,7 +17,11 @@
 #include <linux/unistd.h>
 #include <array>
 
-void hack_start(const char *game_data_dir) {
+void hack_start(for (int i = 0; i < 10; i++) {
+    void *handle = xdl_open("libil2cpp.so", 0);
+    if (!handle) handle = xdl_open("libunity.so", 0);   // added
+    if (handle) {
+        load = true;) {
     bool load = false;
     for (int i = 0; i < 10; i++) {
         void *handle = xdl_open("libil2cpp.so", 0);
